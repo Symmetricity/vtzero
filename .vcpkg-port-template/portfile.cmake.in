@@ -1,0 +1,11 @@
+vcpkg_from_github(
+    OUT_SOURCE_PATH SOURCE_PATH
+    REPO @UPSTREAM_REPOSITORY@
+    REF "@TAG@"
+    SHA512 @SOURCE_SHA512@
+    HEAD_REF @HEAD_REF@
+)
+
+file(INSTALL "${SOURCE_PATH}/include/vtzero" DESTINATION "${CURRENT_PACKAGES_DIR}/include")
+
+vcpkg_install_copyright(FILE_LIST "${SOURCE_PATH}/LICENSE")

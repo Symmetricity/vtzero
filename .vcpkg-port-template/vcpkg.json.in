@@ -1,0 +1,11 @@
+{
+  "name": "@PORT@",
+  "version-semver": "@VERSION@",
+  "description": "Header-only C++ library for reading and writing Mapbox Vector Tiles",
+  "homepage": "https://github.com/@UPSTREAM_REPOSITORY@",
+  "license": "BSD-2-Clause",
+  "supports": "!uwp",
+  "dependencies": [
+    "protozero"
+  ]
+}
